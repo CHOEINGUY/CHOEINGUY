@@ -34,19 +34,19 @@
 
 ## 🚀 만든 것들
 
-| 프로젝트                                | 설명                    | 비고            |
-| --------------------------------------- | ----------------------- | --------------- |
-| [**포트폴리오**](https://choeingyu.com) | 이 이력서 보러 오세요   | 🔥              |
-| **감염병 역학조사 앱**                  | 엑셀 지옥에서 현업 구출 | 실사용 중       |
-| **코호트 검진 대시보드**                | "다음 분~" TTS까지 달림 | 실사용 중       |
-| **파티/이벤트 SaaS**                    | QR 체크인, 익명 하트 💕 | 사이드 프로젝트 |
+| 프로젝트                                  | 설명                    | 비고            |
+| ----------------------------------------- | ----------------------- | --------------- |
+| [**포트폴리오**](https://choeingyu.works) | 이 이력서 보러 오세요   | 🔥              |
+| **감염병 역학조사 앱**                    | 엑셀 지옥에서 현업 구출 | 실사용 중       |
+| **코호트 검진 대시보드**                  | "다음 분~" TTS까지 달림 | 실사용 중       |
+| **파티/이벤트 SaaS**                      | QR 체크인, 익명 하트 💕 | 사이드 프로젝트 |
 
 ---
 
 ## 📫 연락하기
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-choeingyu.com-000?style=flat-square&logo=vercel&logoColor=white)](https://choeingyu.com)
-[![Email](https://img.shields.io/badge/Email-choeingyu@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:choeingyu@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-choeingyu.works-000?style=flat-square&logo=vercel&logoColor=white)](https://choeingyu.works)
+[![Email](https://img.shields.io/badge/Email-chldlsrb07@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:chldlsrb07@gmail.com)
 
 ---
 
